@@ -1,0 +1,25 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f5f2fa; color: #2e243c; font: 16px/1.5 system-ui, sans-serif; }
+main { max-width: 1180px; margin: 44px auto; padding: 24px; }
+header { max-width: 680px; margin-bottom: 32px; }
+.eyebrow { color: #725c8c; font-size: .78rem; letter-spacing: .14em; }
+h1 { font-size: clamp(2.1rem, 5vw, 3.5rem); line-height: 1.12; margin: 16px 0; }
+h2 { font-size: 1.15rem; margin: 0 0 16px; } h3 { font-size: 1.35rem; margin: 8px 0; overflow-wrap: anywhere; }
+.layout { display: grid; grid-template-columns: 320px minmax(0, 1fr); gap: 24px; align-items: start; }
+section { background: white; border: 1px solid #dfd7e9; border-radius: 18px; padding: 24px; margin-bottom: 20px; }
+label { display: block; margin-top: 14px; }
+input, button { font: inherit; border-radius: 9px; border: 1px solid #af9abd; padding: 11px 14px; }
+input { width: 100%; margin: 8px 0; }
+button { background: #62487d; color: white; margin-top: 12px; cursor: pointer; }
+button:disabled { opacity: .55; cursor: default; } button:focus-visible, input:focus-visible { outline: 3px solid #b49bd2; outline-offset: 2px; }
+.secondary { background: white; color: #62487d; margin: 0; }
+.board-heading { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; }
+.board-heading h2 { margin: 0; }
+.message { background: #f3eef9; border-radius: 10px; padding: 12px 16px; overflow-wrap: anywhere; }
+article { border: 1px solid #e2dae9; border-radius: 13px; padding: 20px; margin: 20px 0; }
+.seat-count { color: #60437e; font-weight: 600; font-size: .9rem; }
+.meter { background: #f0eaf6; height: 6px; border-radius: 4px; overflow: hidden; }
+.meter span { display: block; height: 100%; background: #9171af; }
+.guests { color: #6c6177; font-size: .9rem; overflow-wrap: anywhere; }
+small { display: block; color: #74677e; font-size: .82rem; margin-top: 10px; }
+@media (max-width: 760px) { .layout { grid-template-columns: 1fr; } main { margin: 12px auto; padding: 16px; } section { padding: 20px; } }
